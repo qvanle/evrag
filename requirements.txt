@@ -1,0 +1,30 @@
+# Core dependencies
+torch>=1.9.0
+torchvision>=0.10.0
+numpy>=1.19.0
+opencv-python>=4.5.0
+
+# Model transformers
+transformers>=4.30.0
+pillow>=9.0.0
+
+# Vector database & embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.2
+
+# LLM integration
+openai>=0.27.0
+langchain>=0.0.200
+
+# Data models
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Utilities
+python-dotenv>=0.19.0
+
+# Optional: For MIST_VAD (uncomment if needed)
+# apex>=0.1.0        # requires installation from source
+# scikit-learn>=1.0.0
+# h5py>=3.0.0
+# yacs>=0.1.8
